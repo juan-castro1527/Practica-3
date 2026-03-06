@@ -35,6 +35,23 @@ Partial Class Form1
         Me.Label6 = New System.Windows.Forms.Label()
         Me.result = New System.Windows.Forms.Label()
         Me.promediador = New System.Windows.Forms.Button()
+        Me.mt10 = New System.Windows.Forms.TextBox()
+        Me.mt9 = New System.Windows.Forms.TextBox()
+        Me.mt8 = New System.Windows.Forms.TextBox()
+        Me.mt7 = New System.Windows.Forms.TextBox()
+        Me.mt6 = New System.Windows.Forms.TextBox()
+        Me.Label7 = New System.Windows.Forms.Label()
+        Me.Label8 = New System.Windows.Forms.Label()
+        Me.Label9 = New System.Windows.Forms.Label()
+        Me.Label10 = New System.Windows.Forms.Label()
+        Me.Label11 = New System.Windows.Forms.Label()
+        Me.mt12 = New System.Windows.Forms.TextBox()
+        Me.mt11 = New System.Windows.Forms.TextBox()
+        Me.Label12 = New System.Windows.Forms.Label()
+        Me.Label13 = New System.Windows.Forms.Label()
+        Me.mt13 = New System.Windows.Forms.TextBox()
+        Me.Label14 = New System.Windows.Forms.Label()
+        Me.Label15 = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'Label1
@@ -78,9 +95,9 @@ Partial Class Form1
         Me.Label5.AutoSize = True
         Me.Label5.Location = New System.Drawing.Point(28, 218)
         Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(77, 13)
+        Me.Label5.Size = New System.Drawing.Size(64, 13)
         Me.Label5.TabIndex = 4
-        Me.Label5.Text = "Or. Vocavional"
+        Me.Label5.Text = "Literatura IV"
         '
         'mt1
         '
@@ -130,7 +147,7 @@ Partial Class Form1
         'Label6
         '
         Me.Label6.AutoSize = True
-        Me.Label6.Location = New System.Drawing.Point(492, 71)
+        Me.Label6.Location = New System.Drawing.Point(414, 249)
         Me.Label6.Name = "Label6"
         Me.Label6.Size = New System.Drawing.Size(51, 13)
         Me.Label6.TabIndex = 10
@@ -139,7 +156,7 @@ Partial Class Form1
         'result
         '
         Me.result.Font = New System.Drawing.Font("Microsoft Sans Serif", 21.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.result.Location = New System.Drawing.Point(446, 119)
+        Me.result.Location = New System.Drawing.Point(368, 297)
         Me.result.Name = "result"
         Me.result.Size = New System.Drawing.Size(133, 52)
         Me.result.TabIndex = 11
@@ -148,18 +165,189 @@ Partial Class Form1
         '
         'promediador
         '
-        Me.promediador.Location = New System.Drawing.Point(477, 190)
+        Me.promediador.Location = New System.Drawing.Point(399, 368)
         Me.promediador.Name = "promediador"
         Me.promediador.Size = New System.Drawing.Size(75, 48)
         Me.promediador.TabIndex = 12
         Me.promediador.Text = "Calcular promedio"
         Me.promediador.UseVisualStyleBackColor = True
         '
+        'mt10
+        '
+        Me.mt10.Location = New System.Drawing.Point(171, 460)
+        Me.mt10.Name = "mt10"
+        Me.mt10.Size = New System.Drawing.Size(100, 20)
+        Me.mt10.TabIndex = 22
+        Me.mt10.Text = "0"
+        Me.mt10.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'mt9
+        '
+        Me.mt9.Location = New System.Drawing.Point(171, 414)
+        Me.mt9.Name = "mt9"
+        Me.mt9.Size = New System.Drawing.Size(100, 20)
+        Me.mt9.TabIndex = 21
+        Me.mt9.Text = "0"
+        Me.mt9.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'mt8
+        '
+        Me.mt8.Location = New System.Drawing.Point(171, 361)
+        Me.mt8.Name = "mt8"
+        Me.mt8.Size = New System.Drawing.Size(100, 20)
+        Me.mt8.TabIndex = 20
+        Me.mt8.Text = "0"
+        Me.mt8.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'mt7
+        '
+        Me.mt7.Location = New System.Drawing.Point(171, 313)
+        Me.mt7.Name = "mt7"
+        Me.mt7.Size = New System.Drawing.Size(100, 20)
+        Me.mt7.TabIndex = 19
+        Me.mt7.Text = "0"
+        Me.mt7.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'mt6
+        '
+        Me.mt6.Location = New System.Drawing.Point(171, 266)
+        Me.mt6.Name = "mt6"
+        Me.mt6.Size = New System.Drawing.Size(100, 20)
+        Me.mt6.TabIndex = 18
+        Me.mt6.Text = "0"
+        Me.mt6.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'Label7
+        '
+        Me.Label7.AutoSize = True
+        Me.Label7.Location = New System.Drawing.Point(28, 460)
+        Me.Label7.Name = "Label7"
+        Me.Label7.Size = New System.Drawing.Size(77, 13)
+        Me.Label7.TabIndex = 17
+        Me.Label7.Text = "Or. Vocavional"
+        '
+        'Label8
+        '
+        Me.Label8.AutoSize = True
+        Me.Label8.Location = New System.Drawing.Point(28, 414)
+        Me.Label8.Name = "Label8"
+        Me.Label8.Size = New System.Drawing.Size(110, 13)
+        Me.Label8.TabIndex = 16
+        Me.Label8.Text = "Formacion humana IV"
+        '
+        'Label9
+        '
+        Me.Label9.AutoSize = True
+        Me.Label9.Location = New System.Drawing.Point(28, 361)
+        Me.Label9.Name = "Label9"
+        Me.Label9.Size = New System.Drawing.Size(55, 13)
+        Me.Label9.TabIndex = 15
+        Me.Label9.Text = "Biología II"
+        '
+        'Label10
+        '
+        Me.Label10.AutoSize = True
+        Me.Label10.Location = New System.Drawing.Point(28, 313)
+        Me.Label10.Name = "Label10"
+        Me.Label10.Size = New System.Drawing.Size(49, 13)
+        Me.Label10.TabIndex = 14
+        Me.Label10.Text = "Física IV"
+        '
+        'Label11
+        '
+        Me.Label11.AutoSize = True
+        Me.Label11.Location = New System.Drawing.Point(28, 266)
+        Me.Label11.Name = "Label11"
+        Me.Label11.Size = New System.Drawing.Size(55, 13)
+        Me.Label11.TabIndex = 13
+        Me.Label11.Text = "Ed. Física"
+        '
+        'mt12
+        '
+        Me.mt12.Location = New System.Drawing.Point(171, 563)
+        Me.mt12.Name = "mt12"
+        Me.mt12.Size = New System.Drawing.Size(100, 20)
+        Me.mt12.TabIndex = 26
+        Me.mt12.Text = "0"
+        Me.mt12.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'mt11
+        '
+        Me.mt11.Location = New System.Drawing.Point(171, 517)
+        Me.mt11.Name = "mt11"
+        Me.mt11.Size = New System.Drawing.Size(100, 20)
+        Me.mt11.TabIndex = 25
+        Me.mt11.Text = "0"
+        Me.mt11.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'Label12
+        '
+        Me.Label12.AutoSize = True
+        Me.Label12.Location = New System.Drawing.Point(28, 563)
+        Me.Label12.Name = "Label12"
+        Me.Label12.Size = New System.Drawing.Size(68, 13)
+        Me.Label12.TabIndex = 24
+        Me.Label12.Text = "Taller com. II"
+        '
+        'Label13
+        '
+        Me.Label13.AutoSize = True
+        Me.Label13.Location = New System.Drawing.Point(28, 517)
+        Me.Label13.Name = "Label13"
+        Me.Label13.Size = New System.Drawing.Size(76, 13)
+        Me.Label13.TabIndex = 23
+        Me.Label13.Text = "Taller laboral II"
+        '
+        'mt13
+        '
+        Me.mt13.Location = New System.Drawing.Point(171, 617)
+        Me.mt13.Name = "mt13"
+        Me.mt13.Size = New System.Drawing.Size(100, 20)
+        Me.mt13.TabIndex = 28
+        Me.mt13.Text = "0"
+        Me.mt13.TextAlign = System.Windows.Forms.HorizontalAlignment.Right
+        '
+        'Label14
+        '
+        Me.Label14.AutoSize = True
+        Me.Label14.Location = New System.Drawing.Point(28, 617)
+        Me.Label14.Name = "Label14"
+        Me.Label14.Size = New System.Drawing.Size(76, 13)
+        Me.Label14.TabIndex = 27
+        Me.Label14.Text = "Paraescolar IV"
+        '
+        'Label15
+        '
+        Me.Label15.Font = New System.Drawing.Font("Microsoft Sans Serif", 20.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label15.Location = New System.Drawing.Point(341, 456)
+        Me.Label15.Name = "Label15"
+        Me.Label15.Size = New System.Drawing.Size(177, 81)
+        Me.Label15.TabIndex = 29
+        Me.Label15.Text = "Esperando datos"
+        Me.Label15.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(800, 272)
+        Me.ClientSize = New System.Drawing.Size(596, 680)
+        Me.Controls.Add(Me.Label15)
+        Me.Controls.Add(Me.mt13)
+        Me.Controls.Add(Me.Label14)
+        Me.Controls.Add(Me.mt12)
+        Me.Controls.Add(Me.mt11)
+        Me.Controls.Add(Me.Label12)
+        Me.Controls.Add(Me.Label13)
+        Me.Controls.Add(Me.mt10)
+        Me.Controls.Add(Me.mt9)
+        Me.Controls.Add(Me.mt8)
+        Me.Controls.Add(Me.mt7)
+        Me.Controls.Add(Me.mt6)
+        Me.Controls.Add(Me.Label7)
+        Me.Controls.Add(Me.Label8)
+        Me.Controls.Add(Me.Label9)
+        Me.Controls.Add(Me.Label10)
+        Me.Controls.Add(Me.Label11)
         Me.Controls.Add(Me.promediador)
         Me.Controls.Add(Me.result)
         Me.Controls.Add(Me.Label6)
@@ -193,4 +381,21 @@ Partial Class Form1
     Friend WithEvents Label6 As Label
     Friend WithEvents result As Label
     Friend WithEvents promediador As Button
+    Friend WithEvents mt10 As TextBox
+    Friend WithEvents mt9 As TextBox
+    Friend WithEvents mt8 As TextBox
+    Friend WithEvents mt7 As TextBox
+    Friend WithEvents mt6 As TextBox
+    Friend WithEvents Label7 As Label
+    Friend WithEvents Label8 As Label
+    Friend WithEvents Label9 As Label
+    Friend WithEvents Label10 As Label
+    Friend WithEvents Label11 As Label
+    Friend WithEvents mt12 As TextBox
+    Friend WithEvents mt11 As TextBox
+    Friend WithEvents Label12 As Label
+    Friend WithEvents Label13 As Label
+    Friend WithEvents mt13 As TextBox
+    Friend WithEvents Label14 As Label
+    Friend WithEvents Label15 As Label
 End Class
